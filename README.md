@@ -27,5 +27,5 @@ Built using **Python, Scikit-learn, and Streamlit**, this project provides real-
 
 ---
 
-## 📂 Project Structure
+
 
